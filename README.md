@@ -1,8 +1,9 @@
 # Text Peeler
 
-[![PyPI version](https://img.shields.io/pypi/v/text-peeler)][pypi]
 [![Python](https://img.shields.io/pypi/pyversions/text-peeler)][pypi]
-[![Downloads](https://img.shields.io/pypi/dm/text-peeler)][pypi]
+![Tests](https://img.shields.io/badge/tests-0-lightgrey)
+[![Downloads](https://img.shields.io/pepy/dt/text-peeler)][pypi]
+[![Downloads/month](https://img.shields.io/pypi/dm/text-peeler)][pypi]
 [![License](https://img.shields.io/pypi/l/text-peeler)][license]
 
 One command to extract text, tables, images, and forms from any PDF.
@@ -130,7 +131,7 @@ See the [architecture guide][docs-arch] for implementation details.
 
 ## License
 
-[MIT][license]
+[AGPL-3.0][license]
 
 <!-- Link references (absolute URLs for PyPI compatibility) -->
 
