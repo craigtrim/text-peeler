@@ -124,6 +124,10 @@ See the [architecture guide][docs-arch] for implementation details.
 | [Output Formats][docs-formats] | JSON schemas, CSV layouts, Markdown structure |
 | [Architecture][docs-arch] | How the pieces fit together |
 
+## See Also
+
+**[Gutenfetchen][gutenfetchen-github]** ([PyPI][gutenfetchen-pypi]) - Bulk download and process public domain texts from Project Gutenberg. Pairs well with Text Peeler for building large text corpora from mixed sources.
+
 ## License
 
 [MIT][license]
@@ -148,3 +152,6 @@ See the [architecture guide][docs-arch] for implementation details.
 [uc-images]: https://github.com/craigtrim/text-peeler/blob/main/docs/use-cases/image-extraction.md
 [uc-ebooks]: https://github.com/craigtrim/text-peeler/blob/main/docs/use-cases/ebook-conversion.md
 [uc-audit]: https://github.com/craigtrim/text-peeler/blob/main/docs/use-cases/document-auditing.md
+
+[gutenfetchen-github]: https://github.com/craigtrim/gutenfetchen
+[gutenfetchen-pypi]: https://pypi.org/project/gutenfetchen/
