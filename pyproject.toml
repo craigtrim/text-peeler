@@ -1,0 +1,88 @@
+[tool.poetry]
+name = "text-peeler"
+version = "0.1.0"
+description = "PDF text, table, image, and form extraction utilities"
+authors = ["Craig Trim <craigtrim@gmail.com>"]
+readme = "CONTEXT.md"
+license = "MIT"
+packages = [{ include = "text_peeler" }]
+keywords = [
+    "pdf",
+    "epub",
+    "mobi",
+    "ebook",
+    "extraction",
+    "ocr",
+    "tables",
+    "forms",
+    "images",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Text Processing",
+]
+
+[tool.poetry.scripts]
+# text-peeler-detect sample.pdf
+text-peeler-detect = "text_peeler.detect:main"
+# text-peeler-ensemble sample.pdf
+text-peeler-ensemble = "text_peeler.ensemble:main"
+# text-peeler-native sample.pdf
+text-peeler-native = "text_peeler.extractors.native:main"
+# text-peeler-scanned sample.pdf
+text-peeler-scanned = "text_peeler.extractors.scanned:main"
+# text-peeler-mixed sample.pdf
+text-peeler-mixed = "text_peeler.extractors.mixed:main"
+# text-peeler-tables sample.pdf
+text-peeler-tables = "text_peeler.extractors.tables:main"
+# text-peeler-images sample.pdf
+text-peeler-images = "text_peeler.extractors.images:main"
+# text-peeler-forms sample.pdf
+text-peeler-forms = "text_peeler.extractors.forms:main"
+# text-peeler-epub book.epub
+text-peeler-epub = "text_peeler.extractors.epub:main"
+# text-peeler-ebook book.lit  (also .prc, .mobi — requires Calibre)
+text-peeler-ebook = "text_peeler.extractors.ebook:main"
+
+[tool.poetry.urls]
+Homepage = "https://github.com/craigtrim/text-peeler"
+Repository = "https://github.com/craigtrim/text-peeler"
+Issues = "https://github.com/craigtrim/text-peeler/issues"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pymupdf = "^1.25"
+pdfplumber = "^0.11"
+pytesseract = "^0.3"
+Pillow = "^11"
+ocrmypdf = "^16"
+ebooklib = "^0.18"
+beautifulsoup4 = "^4.12"
+pyobjc-framework-quartz = "^12.1"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+ruff = "^0.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-v --cov=text_peeler --cov-report=term-missing"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W"]
+ignore = []
