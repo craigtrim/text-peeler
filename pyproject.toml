@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "text-peeler"
-version = "0.1.0"
+version = "1.0.0"
 description = "PDF text, table, image, and form extraction utilities"
 authors = ["Craig Trim <craigtrim@gmail.com>"]
 readme = "README.md"
@@ -18,7 +18,7 @@ keywords = [
     "images",
 ]
 classifiers = [
-    "Development Status :: 3 - Alpha",
+    "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "License :: OSI Approved :: GNU Affero General Public License v3",
     "Programming Language :: Python :: 3",
