@@ -3,7 +3,7 @@ name = "text-peeler"
 version = "0.1.0"
 description = "PDF text, table, image, and form extraction utilities"
 authors = ["Craig Trim <craigtrim@gmail.com>"]
-readme = "CONTEXT.md"
+readme = "README.md"
 license = "MIT"
 packages = [{ include = "text_peeler" }]
 keywords = [
